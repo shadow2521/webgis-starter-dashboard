@@ -28,8 +28,8 @@ const PENGATURAN = {
   pusatPeta: [-6.92, 107.6],   // [lintang, bujur]
   zoomAwal: 8,
   zoomSaatDipilih: 10,
-  radiusTerkecil: 4,    // piksel, untuk nilai 1
-  radiusTerbesar: 26,   // piksel, untuk nilai terbesar pada data
+  radiusTerkecil: 8,    // piksel, untuk nilai 1
+  radiusTerbesar: 36,   // piksel, untuk nilai terbesar pada data
   // Warna tiap kategori. Kategori yang tidak terdaftar memakai warnaLain.
   warnaKategori: {
     'Kabupaten': '#d95f02',
